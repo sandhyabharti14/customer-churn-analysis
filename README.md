@@ -1,6 +1,6 @@
 # 📊 Customer Churn Analysis & Retention Dashboard
 
-![Dashboard Preview](dashboard_preview.png)
+![Dashboard Preview](dashboard-preview.png)
 
 🔴 **Live Dashboard:** [telecom-churn-dashboard.netlify.app](https://telecom-churn-dashboard.netlify.app)
 
